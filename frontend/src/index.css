@@ -64,6 +64,20 @@
 /* ── Reset ─────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* ── Hide system cursor only when flashlight effect is active ── */
+.flashlight-active *,
+.flashlight-active *::before,
+.flashlight-active *::after,
+.flashlight-active a,
+.flashlight-active button,
+.flashlight-active input,
+.flashlight-active textarea,
+.flashlight-active select,
+.flashlight-active label,
+.flashlight-active [role="button"] {
+  cursor: none !important;
+}
+
 html { scroll-behavior: smooth; }
 
 body {
@@ -345,6 +359,7 @@ input, textarea { font-family: inherit; }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-6);
+  overflow: visible;
 }
 
 .grid-4 {

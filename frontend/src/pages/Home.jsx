@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import FlashlightCursor from '../components/FlashlightCursor';
 import './Home.css';
 
 const simulations = [
@@ -75,6 +76,7 @@ export default function Home() {
 
   return (
     <div className="home page">
+      <FlashlightCursor />
       {/* ── Hero ────────────────────────────────────────────────── */}
       <section className="hero container">
         <div className="hero__tag badge badge-info animate-fade-up">
