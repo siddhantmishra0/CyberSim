@@ -15,6 +15,7 @@ async function init() {
   // Connect WITHOUT specifying a database first (so we can CREATE the DB)
   const conn = await mysql.createConnection({
     host          : process.env.DB_HOST     || "localhost",
+    port          : process.env.DB_PORT     || 3306,
     user          : process.env.DB_USER     || "root",
     password      : process.env.DB_PASSWORD || "password",
     multipleStatements: true,   // required to run the whole .sql file at once
