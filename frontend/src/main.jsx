@@ -1,3 +1,7 @@
+import axios from 'axios';
+// This will use the environment variable in production, 
+// and fallback to empty string (which uses your vite proxy) locally
+axios.defaults.baseURL = import.meta.env.VITE_API_BASE_URL || '';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
