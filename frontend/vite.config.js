@@ -8,7 +8,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'http://localhost:5000',
+        target: 'https://cybersim-production-16e4.up.railway.app',
         changeOrigin: true,
         secure: false,
       },

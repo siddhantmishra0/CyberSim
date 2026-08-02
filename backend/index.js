@@ -10,7 +10,7 @@ const app = express();
 
 // ─── Security Middleware ───────────────────────────────────────────────────────
 app.use(helmet());
-app.use(cors({ origin: "http://localhost:5173", credentials: true }));
+app.use(cors({ origin: "https://cyber-sim-cyan.vercel.app", credentials: true }));
 app.use(express.json());
 
 // Rate limiting – 100 requests per 15 minutes
